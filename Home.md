@@ -18,9 +18,11 @@ There are a number of circuit diagrams of the Stylophone available on the web, h
 
 ___The Stylophone board used for Reverse Engineering___
 
+For information about the schematic please see the [schematic and design description](Schematic).  The [original technical documentation](Original-Technical-Documentation) is also available.
+
 ## 3D Printable case
 
-The project also includes a 3D printable case for the original Stylophone in OpenSCAD format.  Select the appropriate page from the side-bar for more details.
+The project also includes a 3D printable case for the original Stylophone in OpenSCAD format.  Select the [3D printable case](Case) page for more details.
 
 ![](assets/renders/case_top.png)
 

@@ -44,7 +44,7 @@ An interesting feature of the circuit is the line-out for connecting the Styloph
 
 ## Relaxation Oscillator
 
-Please see the [Relaxation Oscillator](Relaxation-Oscillator.md) page for details.
+Please see the [Relaxation Oscillator](Relaxation-Oscillator) page for details.
 
 ### Bass and Treble Stylophones
 
