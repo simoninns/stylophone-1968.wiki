@@ -6,9 +6,13 @@ Since the original PUT component isn't marked in the 1968 Stylophone, we can use
 
 The following oscilloscope trace shows a typical output from the PUT (from TP1 on the schematic):
 
-![](assets/re/stylo_put.png)
+![](assets/re/stylo_put_20us.png)
 
-___PUT output on TP1___
+___PUT output on TP1 at 20us/div___
+
+![](assets/re/stylo_put_2ms.png)
+
+___PUT output on TP1 at 2ms/div___
 
 Note that R21 (on the lower-side of the keyboard) is just to ensure the direction of flow, otherwise the stylus would short to GND when connected to the very last note.  The value of R21 is therefore not critical (and the original documentation states it can be from 100K to 470K with 390K preferred).
 
